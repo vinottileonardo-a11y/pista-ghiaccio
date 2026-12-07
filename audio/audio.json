@@ -423,7 +423,7 @@
   "id": "benvenuto",
   "file": "benvenuto.mp3",
   "categoria": "annunci",
-  "testo": "Benvenuti alla Pista del Ghiaccio di Sestri Levante, di Andrea e Alberto! Pattini ai piedi, sorriso stampato in faccia e... buon divertimento a tutti!"
+  "testo": "Benvenuti alla Pista del Ghiaccio! Pattini ai piedi, sorriso stampato in faccia e... buon divertimento a tutti!"
  },
  {
   "id": "apertura",
@@ -456,16 +456,10 @@
   "testo": "Per divertirci tutti in sicurezza: si pattina in un solo senso, non si corre e non si spinge. Grazie!"
  },
  {
-  "id": "pausa_ghiaccio",
-  "file": "pausa_ghiaccio.mp3",
+  "id": "pulizia_pista",
+  "file": "pulizia_pista.mp3",
   "categoria": "annunci",
-  "testo": "La pista chiude per qualche minuto per sistemare il ghiaccio. Torniamo subito!"
- },
- {
-  "id": "riapertura",
-  "file": "riapertura.mp3",
-  "categoria": "annunci",
-  "testo": "Il ghiaccio è pronto, liscio come uno specchio! La pista è di nuovo aperta!"
+  "testo": "Attenzione, attenzione! Tra pochi istanti la pista verrà pulita. Fate attenzione alla pala: lasciate passare chi pulisce e pattinate con prudenza. Grazie a tutti!"
  },
  {
   "id": "noleggio_pinguini",
@@ -477,7 +471,7 @@
   "id": "auguri_natale",
   "file": "auguri_natale.mp3",
   "categoria": "feste",
-  "testo": "Tanti auguri di buon Natale da Andrea, Alberto e da tutta la famiglia della pista!"
+  "testo": "Tanti auguri di buon Natale da tutta la famiglia della pista!"
  },
  {
   "id": "auguri_capodanno",
@@ -501,13 +495,13 @@
   "id": "passanti_2",
   "file": "passanti_2.mp3",
   "categoria": "passanti",
-  "testo": "Quest'inverno regalatevi una giornata sul ghiaccio! Alla pista di Andrea e Alberto il divertimento è per tutta la famiglia, dai più piccoli ai nonni!"
+  "testo": "Quest'inverno regalatevi una giornata sul ghiaccio! Alla Pista del Ghiaccio il divertimento è per tutta la famiglia, dai più piccoli ai nonni!"
  },
  {
   "id": "passanti_3",
   "file": "passanti_3.mp3",
   "categoria": "passanti",
-  "testo": "Pattini ai piedi e via! Alla pista di Andrea e Alberto si scivola, si ride e ci si diverte insieme. Pattini e pinguini a noleggio, direttamente alla cassa!"
+  "testo": "Pattini ai piedi e via! Alla Pista del Ghiaccio si scivola, si ride e ci si diverte insieme. Pattini e pinguini a noleggio, direttamente alla cassa!"
  },
  {
   "id": "passanti_4",
@@ -519,13 +513,13 @@
   "id": "passanti_5",
   "file": "passanti_5.mp3",
   "categoria": "passanti",
-  "testo": "Una serata diversa con gli amici? Un pomeriggio speciale con i bambini? La pista di Andrea e Alberto è il posto giusto. Vi aspettiamo sul ghiaccio!"
+  "testo": "Una serata diversa con gli amici? Un pomeriggio speciale con i bambini? La Pista del Ghiaccio è il posto giusto. Vi aspettiamo sul ghiaccio!"
  },
  {
   "id": "passanti_6",
   "file": "passanti_6.mp3",
   "categoria": "passanti",
-  "testo": "Luci, musica e ghiaccio: la magia dell'inverno è arrivata a Sestri Levante! Pista del Ghiaccio di Andrea e Alberto... scivolare non è mai stato così bello!"
+  "testo": "Luci, musica e ghiaccio: la magia dell'inverno è arrivata in città! Pista del Ghiaccio... scivolare non è mai stato così bello!"
  },
  {
   "id": "jingle_richiamo",
